@@ -1,0 +1,10 @@
+Hello
+World
+
+This file contains
+multiple
+
+empty lines
+
+at the end.
+

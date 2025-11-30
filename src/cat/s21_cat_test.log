@@ -1,0 +1,89 @@
+PASS: ./s21_cat  ./tests/test2.txt
+PASS: ./s21_cat -n ./tests/test2.txt
+PASS: ./s21_cat -b ./tests/test2.txt
+PASS: ./s21_cat -s ./tests/test2.txt
+PASS: ./s21_cat -e ./tests/test4.txt
+PASS: ./s21_cat -E ./tests/test2.txt
+PASS: ./s21_cat -t ./tests/test4.txt
+PASS: ./s21_cat -T ./tests/test4.txt
+PASS: ./s21_cat -v ./tests/test4.txt
+=========================================
+FAIL: ./s21_cat -ben ./tests/test2.txt
+----- Ожидалось (cat) -----
+     1	Hello$
+     2	World$
+$
+     3	This file contains$
+     4	multiple$
+$
+     5	empty lines$
+$
+     6	at the end.$
+$
+----- Получено (s21_cat) -----
+     1	Hello$
+     2	World$
+
+     3	This file contains$
+     4	multiple$
+
+     5	empty lines$
+
+     6	at the end.$
+
+Коды возврата: s21_cat=0  cat=0
+-----------------------------------------
+PASS: ./s21_cat -s -n ./tests/test2.txt
+PASS: ./s21_cat -n -E -T ./tests/test2.txt
+PASS: ./s21_cat -v -t ./tests/test4.txt
+PASS: ./s21_cat -vet ./tests/test4.txt
+=========================================
+FAIL: ./s21_cat -n ./tests/test2.txt ./tests/test4.txt
+----- Ожидалось (cat) -----
+     1	Hello
+     2	World
+     3	
+     4	This file contains
+     5	multiple
+     6	
+     7	empty lines
+     8	
+     9	at the end.
+    10	
+    11	
+    12	str          !
+    13	
+    14	
+    15	
+    16	
+    17	
+    18	
+    19		 end.
+    20	
+    21	
+----- Получено (s21_cat) -----
+     1	Hello
+     2	World
+     3	
+     4	This file contains
+     5	multiple
+     6	
+     7	empty lines
+     8	
+     9	at the end.
+    10	
+     1	
+     2	str          !
+     3	
+     4	
+     5	
+     6	
+     7	
+     8	
+     9		 end.
+    10	
+    11	
+Коды возврата: s21_cat=0  cat=0
+-----------------------------------------
+PASS: ./s21_cat  ./tests/test1.txt
+PASS: ./s21_cat -s ./tests/test3.txt

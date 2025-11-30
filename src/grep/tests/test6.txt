@@ -1,0 +1,6 @@
+[INFO] Start process
+[DEBUG] Variable x = 42
+[ERROR] Null pointer exception
+User logged in
+hello-user
+HELLO_user

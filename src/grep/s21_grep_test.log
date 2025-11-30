@@ -1,0 +1,17 @@
+PASS: ./s21_grep  pet ./tests/test1.txt
+PASS: ./s21_grep -e horse ./tests/test1.txt
+PASS: ./s21_grep -e apple -e banana  ./tests/test2.txt
+PASS: ./s21_grep -i apple ./tests/test2.txt
+PASS: ./s21_grep -v apple ./tests/test2.txt
+PASS: ./s21_grep -c apple ./tests/test2.txt
+PASS: ./s21_grep -l apple ./tests/test1.txt ./tests/test2.txt ./tests/test4.txt
+PASS: ./s21_grep -n banana ./tests/test2.txt
+PASS: ./s21_grep -in apple ./tests/test2.txt
+PASS: ./s21_grep -cv apple ./tests/test2.txt
+PASS: ./s21_grep -il APPLE ./tests/test2.txt ./tests/test4.txt
+PASS: ./s21_grep  ^apple$ ./tests/test2.txt
+PASS: ./s21_grep -e a.*e ./tests/test2.txt
+PASS: ./s21_grep  apple ./tests/test1.txt ./tests/test2.txt
+PASS: ./s21_grep -n the ./tests/test1.txt
+PASS: ./s21_grep  test non_existent.txt ./tests/test1.txt
+PASS: ./s21_grep -v -e apple -e banana  ./tests/test2.txt
